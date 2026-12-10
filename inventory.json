@@ -1,26 +1,10 @@
 {
   "dealership": "Zender Ford",
-  "generated_at": "2026-11-18T16:17:28",
+  "generated_at": "2026-12-10T06:05:14",
   "vehicle_count": 200,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "Dodge Journey 2010 for salein Spruce Grove",
-      "vin": "3D4PG5FV6AT100783",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/d224580ea6fd.html",
-      "condition": "used",
-      "price": 10989.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "RAM 1500 2012 for salein Spruce Grove",
-      "vin": "1C6RD7GT9CS118424",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/0c422f092b89.html",
-      "condition": "used",
-      "price": 12777.0,
-      "price_currency": "CAD"
-    },
     {
       "name": "Ford F-150 2014 for salein Spruce Grove",
       "vin": "1FTFW1ET9EKF83925",
@@ -38,6 +22,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "RAM 3500 2016 for salein Spruce Grove",
+      "vin": "3C63R3FLXGG106183",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/4044309133da.html",
+      "condition": "used",
+      "price": 46989.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Chrysler Pacifica 2017 for salein Spruce Grove",
       "vin": "2C4RC1EG4HR756572",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/da892ae2f7f7.html",
@@ -46,19 +38,27 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Ford Escape 2017 for salein Spruce Grove",
-      "vin": "1FMCU0GD1HUB10923",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/0f30770fd7ea.html",
-      "condition": "used",
-      "price": 14989.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Ford EcoSport 2018 for salein Spruce Grove",
       "vin": "MAJ3P1TE2JC166791",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/4860ec1d7290.html",
       "condition": "used",
       "price": 12989.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Escape 2018 for salein Spruce Grove",
+      "vin": "1FMCU9GD8JUB89517",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/61a953ede989.html",
+      "condition": "used",
+      "price": 13989.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Explorer 2018 for salein Spruce Grove",
+      "vin": "1FM5K8GT9JGC29697",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/874fd38ba617.html",
+      "condition": "used",
+      "price": 13989.0,
       "price_currency": "CAD"
     },
     {
@@ -78,11 +78,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Santa Fe 2019 for salein Spruce Grove",
+      "name": "Hyundai Santa Fe XL 2019 for salein Spruce Grove",
       "vin": "KM8SNDHF6KU297146",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/bbfb6db03b2d.html",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/1b5cbf0264b4.html",
       "condition": "used",
-      "price": 20025.0,
+      "price": 17989.0,
       "price_currency": "CAD"
     },
     {
@@ -94,19 +94,19 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Kia Sportage 2019 for salein Spruce Grove",
+      "vin": "KNDPNCAC3K7506538",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/9b5cd7440112.html",
+      "condition": "used",
+      "price": 13989.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "BMW X7 2020 for salein Spruce Grove",
       "vin": "5UXCX6C0XL9C64304",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/38fccc9de08b.html",
       "condition": "used",
       "price": 51998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Dodge Caravan 2020 for salein Spruce Grove",
-      "vin": "2C4RDGCG4LR208633",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/ab54f029e371.html",
-      "condition": "used",
-      "price": 26989.0,
       "price_currency": "CAD"
     },
     {
@@ -123,6 +123,14 @@
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/b700418ab3e6.html",
       "condition": "used",
       "price": 28887.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Honda Odyssey 2020 for salein Spruce Grove",
+      "vin": "5FNRL6H41LB502594",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/b7e816135c59.html",
+      "condition": "used",
+      "price": 35888.0,
       "price_currency": "CAD"
     },
     {
@@ -150,14 +158,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Hyundai Santa Fe Hybrid 2021 for salein Spruce Grove",
-      "vin": "KM8S3DA19MU013385",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/7f13c5fbe9dd.html",
-      "condition": "used",
-      "price": 29127.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Jeep Grand Cherokee 2021 for salein Spruce Grove",
       "vin": "1C4RJFBG6MC684784",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/fbca2f688a46.html",
@@ -171,14 +171,6 @@
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/6d042c1b1f6c.html",
       "condition": "used",
       "price": 36248.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Cadillac Escalade 2022 for salein Spruce Grove",
-      "vin": "1GYS4AKLXNR243919",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/7ac40d331aed.html",
-      "condition": "used",
-      "price": 78989.0,
       "price_currency": "CAD"
     },
     {
@@ -198,14 +190,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Ford Edge 2022 for salein Spruce Grove",
-      "vin": "2FMPK4J92NBA83882",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/a80046bc64c3.html",
-      "condition": "used",
-      "price": 26127.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Ford Escape 2022 for salein Spruce Grove",
       "vin": "1FMCU9H62NUB19193",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/df82d9ef17cf.html",
@@ -219,6 +203,30 @@
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/5dd0b2e5e2d6.html",
       "condition": "used",
       "price": 32989.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Ranger 2022 for salein Spruce Grove",
+      "vin": "1FTER4FH0NLD50833",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/e84ff90cf9a1.html",
+      "condition": "used",
+      "price": 1138.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "GMC Sierra 1500 2022 for salein Spruce Grove",
+      "vin": "1GTU9FED0NZ203561",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/73805fc6f572.html",
+      "condition": "used",
+      "price": 46989.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Honda Civic Hatchback 2022 for salein Spruce Grove",
+      "vin": "19XFL1G86NE402347",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/18b6f5850ef0.html",
+      "condition": "used",
+      "price": 25127.0,
       "price_currency": "CAD"
     },
     {
@@ -270,14 +278,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Kia Sportage 2023 for salein Spruce Grove",
-      "vin": "KNDPXCAF8P7194714",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/e2d5dd7381a2.html",
-      "condition": "used",
-      "price": 30998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lincoln Aviator 2023 for salein Spruce Grove",
       "vin": "5LM5J7XC7PGL28313",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/2da093837925.html",
@@ -302,14 +302,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Ford Expedition 2024 for salein Spruce Grove",
-      "vin": "1FMJU1P88REA13004",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/a0b1f7e2587a.html",
-      "condition": "used",
-      "price": 72888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Ford F-150 2024 for salein Spruce Grove",
       "vin": "1FTFW3L85RKD63472",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/92ceebe3e408.html",
@@ -326,11 +318,35 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Ford Super Duty F-350 SRW 2024 for salein Spruce Grove",
+      "vin": "1FTRF3BT9REE51698",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/7dc25fdad583.html",
+      "condition": "used",
+      "price": 66989.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Transit Cargo Van 2024 for salein Spruce Grove",
+      "vin": "1FTBF8C8XRKA26176",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/26fe39a64f65.html",
+      "condition": "used",
+      "price": 44989.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "GMC Yukon 2024 for salein Spruce Grove",
       "vin": "1GKS2DKL7RR226339",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/594455a488df.html",
       "condition": "used",
       "price": 86488.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "GMC Yukon XL 2024 for salein Spruce Grove",
+      "vin": "1GKS2HKL1RR235643",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/5c2e22c5a39c.html",
+      "condition": "used",
+      "price": 77989.0,
       "price_currency": "CAD"
     },
     {
@@ -374,6 +390,46 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Chrysler Grand Caravan 2025 for salein Spruce Grove",
+      "vin": "2C4RC1ZG8SR542864",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/91d8cdb2aa28.html",
+      "condition": "used",
+      "price": 39777.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Dodge Durango 2025 for salein Spruce Grove",
+      "vin": "1C4SDJCT9SC500197",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/8930e89edf5d.html",
+      "condition": "used",
+      "price": 49488.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Bronco Sport 2025 for salein Spruce Grove",
+      "vin": "3FMCR9CN5SRE44701",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/c397da8ff87e.html",
+      "condition": "used",
+      "price": 35488.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Escape 2025 for salein Spruce Grove",
+      "vin": "1FMCU9MZ9SUA00729",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/128bae4a99bf.html",
+      "condition": "used",
+      "price": 36988.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Explorer 2025 for salein Spruce Grove",
+      "vin": "1FMUK8KH8SGC50749",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/e67de96e2ba9.html",
+      "condition": "used",
+      "price": 54248.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Ford F-150 2025 for salein Spruce Grove",
       "vin": "1FTFW4L88SFA06758",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/c95da568e2bb.html",
@@ -398,6 +454,46 @@
       "price_currency": "CAD"
     },
     {
+      "name": "GMC Sierra 1500 2025 for salein Spruce Grove",
+      "vin": "3GTUUGEL5SG315733",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/ca030692498d.html",
+      "condition": "used",
+      "price": 72998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Honda CR-V 2025 for salein Spruce Grove",
+      "vin": "2HKRS4H23SH117754",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/ead4dfb8bf97.html",
+      "condition": "used",
+      "price": 39488.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Sportage 2025 for salein Spruce Grove",
+      "vin": "KNDPVCDF6S7378611",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/8a6c99a152d3.html",
+      "condition": "used",
+      "price": 35888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lincoln Nautilus 2025 for salein Spruce Grove",
+      "vin": "5LMPJ8KA6SJ977729",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/e68b5d9056b3.html",
+      "condition": "used",
+      "price": 61488.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Equinox 2026 for salein Spruce Grove",
+      "vin": "3GNAXPEG0TL131569",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/c4425bf0be73.html",
+      "condition": "used",
+      "price": 35988.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "GMC Sierra 1500 2026 for salein Spruce Grove",
       "vin": "3GTUUGE89TG231492",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/b6c1abfd27b7.html",
@@ -406,11 +502,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "GMC Terrain 2026 for salein Spruce Grove",
+      "vin": "3GKALUEG8TL131780",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/743db14a4609.html",
+      "condition": "used",
+      "price": 35998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Toyota RAV4 2026 for salein Spruce Grove",
       "vin": "2T36CRAV9TC027103",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/9bd7d732ad6b.html",
       "condition": "used",
       "price": 48777.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Expedition 2027 for salein Spruce Grove",
+      "vin": "1FMJU1MG5VEA00748",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/71c8537e5256.html",
+      "condition": "used",
+      "price": 107989.0,
       "price_currency": "CAD"
     },
     {
@@ -430,17 +542,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2012 RAM 1500 4WD Quad Cab 6.4 Ft Box SLTin Spruce Grove",
-      "vin": "1C6RD7GT9CS118424",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/5c6c29a6cd7d.html",
-      "year": 2012,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 12777.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2014 Ford F-150 FX4 6.5FT BOXin Spruce Grove",
       "vin": "1FTFW1ET9EKF83925",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/dda7540796d7.html",
@@ -449,6 +550,39 @@
       "model": "F-150",
       "condition": "used",
       "price": 17989.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Ford Super Duty F-350 DRW Lariatin Spruce Grove",
+      "vin": "1FT8W3DT3JEC15528",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/397048d06fba.html",
+      "year": 2018,
+      "make": "Ford",
+      "model": "Super Duty",
+      "condition": "used",
+      "price": 57488.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Jeep Cherokee Limited FWDin Spruce Grove",
+      "vin": "1C4PJLDX6KD209923",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/f5839c140b69.html",
+      "year": 2019,
+      "make": "Jeep",
+      "model": "Cherokee",
+      "condition": "used",
+      "price": 17998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Jeep Cherokee Trailhawk Elite 4x4in Spruce Grove",
+      "vin": "1C4PJMBX0KD458453",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/3a7cbf626eff.html",
+      "year": 2019,
+      "make": "Jeep",
+      "model": "Cherokee",
+      "condition": "used",
+      "price": 22998.0,
       "price_currency": "CAD"
     },
     {
@@ -496,17 +630,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Dodge Challenger Scat Pack 392 RWDin Spruce Grove",
-      "vin": "2C3CDZFJ9NH181189",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/c9dd6998b27c.html",
-      "year": 2022,
-      "make": "Dodge",
-      "model": "Challenger",
-      "condition": "used",
-      "price": 64444.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Jeep Grand Cherokee Summit Reserve 4x4in Spruce Grove",
       "vin": "1C4RJHET7N8614316",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/2fdf82644f7f.html",
@@ -540,14 +663,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Ford F-150 Tremor 4WD SuperCrew 5.5' Boxin Spruce Grove",
-      "vin": "1FTEW1E82PFB96488",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/8ce6dbc94cc6.html",
+      "name": "2023 Ford F-150 XLT 4WD SuperCrew 5.5' Boxin Spruce Grove",
+      "vin": "1FTFW1E80PKF02745",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/7ade370afbae.html",
       "year": 2023,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 57777.0,
+      "price": 47588.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Ford F-150 XLT 4WD SuperCrew 5.5' Boxin Spruce Grove",
+      "vin": "1FTFW1E82PFA15202",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/60f3ac3b22f1.html",
+      "year": 2023,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 39788.0,
       "price_currency": "CAD"
     },
     {
@@ -573,17 +707,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Kia Sportage X-Line Limited AWD w/Black Interiorin Spruce Grove",
-      "vin": "KNDPXCAF8P7194714",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/c92a0c5f41ad.html",
-      "year": 2023,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "used",
-      "price": 30998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Ford Bronco Big Bend 4 Door 4x4in Spruce Grove",
       "vin": "1FMDE7BH4RLA11282",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/f6531ae97d72.html",
@@ -606,17 +729,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Ford Expedition King Ranch 4x4in Spruce Grove",
-      "vin": "1FMJU1P88REA13004",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/213897e135c3.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "Expedition",
-      "condition": "used",
-      "price": 72888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Ford F-150 XLT 4WD SuperCrew 5.5' Boxin Spruce Grove",
       "vin": "1FTFW3L85RKD63472",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/4536a3d6bad0.html",
@@ -625,6 +737,17 @@
       "model": "F-150",
       "condition": "used",
       "price": 50488.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Ford F-150 XLT 4WD SuperCrew 5.5' Boxin Spruce Grove",
+      "vin": "1FTFW3L8XRKD77769",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/2f191f5860d3.html",
+      "year": 2024,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 52888.0,
       "price_currency": "CAD"
     },
     {
@@ -793,6 +916,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Chevrolet Silverado 3500HD 4WD Crew Cab Standard Box LTZin Spruce Grove",
+      "vin": "1GC4KUEY2SF263866",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/ef192def2ad4.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Silverado 3500HD",
+      "condition": "used",
+      "price": 85788.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Chevrolet Silverado 3500HD ",
       "vin": "1GC4KUEY2SF263866",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/new/eae49e7dcd0c.html",
@@ -812,17 +946,6 @@
       "model": "Grand Caravan",
       "condition": "used",
       "price": 40488.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Chrysler Grand Caravan ",
-      "vin": "2C4RC1ZG8SR542864",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/91d8cdb2aa28.html",
-      "year": 2025,
-      "make": "Chrysler",
-      "model": "Grand Caravan",
-      "condition": "used",
-      "price": 40998.0,
       "price_currency": "CAD"
     },
     {
@@ -850,17 +973,6 @@
     {
       "name": "2025 Dodge Durango ",
       "vin": "1C4SDJCT9SC500197",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/8930e89edf5d.html",
-      "year": 2025,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "used",
-      "price": 49488.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Dodge Durango ",
-      "vin": "1C4SDJCT9SC500197",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/new/8930e89edf5d.html",
       "year": 2025,
       "make": "Dodge",
@@ -870,47 +982,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Ford Bronco Sport Outer Banks 4x4in Spruce Grove",
-      "vin": "3FMCR9CN5SRE44701",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/9cad0fd18645.html",
-      "year": 2025,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "used",
-      "price": 35777.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Ford Bronco Sport ",
-      "vin": "3FMCR9CN5SRE44701",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/c397da8ff87e.html",
-      "year": 2025,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "used",
-      "price": 35777.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Ford Escape ",
+      "name": "2025 Ford Escape ST-Line AWDin Spruce Grove",
       "vin": "1FMCU9MZ9SUA00729",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/128bae4a99bf.html",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/fdbf32986a90.html",
       "year": 2025,
       "make": "Ford",
       "model": "Escape",
       "condition": "used",
-      "price": 37989.0,
+      "price": 36988.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Ford Explorer ",
+      "name": "2025 Ford Explorer ST-Line 4WDin Spruce Grove",
       "vin": "1FMUK8KH8SGC50749",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/e67de96e2ba9.html",
+      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/179f7f879fc8.html",
       "year": 2025,
       "make": "Ford",
       "model": "Explorer",
       "condition": "used",
-      "price": 54888.0,
+      "price": 54248.0,
       "price_currency": "CAD"
     },
     {
@@ -993,45 +1083,12 @@
     {
       "name": "2025 GMC Sierra 1500 ",
       "vin": "3GTUUGEL5SG315733",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/ca030692498d.html",
-      "year": 2025,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "used",
-      "price": 74888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 GMC Sierra 1500 ",
-      "vin": "3GTUUGEL5SG315733",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/new/ca030692498d.html",
       "year": 2025,
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
       "price": 74888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Honda CR-V LX AWDin Spruce Grove",
-      "vin": "2HKRS4H23SH117754",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/aae91117303d.html",
-      "year": 2025,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "used",
-      "price": 39777.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Honda CR-V ",
-      "vin": "2HKRS4H23SH117754",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/ead4dfb8bf97.html",
-      "year": 2025,
-      "make": "Honda",
-      "model": "CR-V",
-      "condition": "used",
-      "price": 39777.0,
       "price_currency": "CAD"
     },
     {
@@ -1053,18 +1110,7 @@
       "make": "Kia",
       "model": "Sportage",
       "condition": "used",
-      "price": 36248.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Kia Sportage ",
-      "vin": "KNDPVCDF6S7378611",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/8a6c99a152d3.html",
-      "year": 2025,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "used",
-      "price": 36248.0,
+      "price": 35888.0,
       "price_currency": "CAD"
     },
     {
@@ -1080,17 +1126,6 @@
     },
     {
       "name": "2025 Lincoln Nautilus Reserve AWDin Spruce Grove",
-      "vin": "5LMPJ8KA5SJ980167",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/92c8afcc97dd.html",
-      "year": 2025,
-      "make": "Lincoln",
-      "model": "Nautilus",
-      "condition": "used",
-      "price": 60777.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Lincoln Nautilus Reserve AWDin Spruce Grove",
       "vin": "5LMPJ8KA6SJ977729",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/b0283e647f71.html",
       "year": 2025,
@@ -1098,17 +1133,6 @@
       "model": "Nautilus",
       "condition": "used",
       "price": 62488.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Lincoln Nautilus ",
-      "vin": "5LMPJ8KA5SJ980167",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/e68b5d9056b3.html",
-      "year": 2025,
-      "make": "Lincoln",
-      "model": "Nautilus",
-      "condition": "used",
-      "price": 60777.0,
       "price_currency": "CAD"
     },
     {
@@ -1134,28 +1158,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Volkswagen Taos Comfortline 4MOTIONin Spruce Grove",
-      "vin": "3VVUC7B22SM060623",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/abc8f0bed6b5.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used",
-      "price": 30888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Volkswagen Taos ",
-      "vin": "3VVUC7B22SM060623",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/2b8453e2b61c.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used",
-      "price": 30989.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Volkswagen Taos ",
       "vin": "3VVUC7B22SM060623",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/new/2b8453e2b61c.html",
@@ -1174,7 +1176,7 @@
       "make": "Chevrolet",
       "model": "Equinox",
       "condition": "used",
-      "price": 36998.0,
+      "price": 35988.0,
       "price_currency": "CAD"
     },
     {
@@ -1185,18 +1187,7 @@
       "make": "Chevrolet",
       "model": "Equinox",
       "condition": "used",
-      "price": 36488.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Equinox ",
-      "vin": "3GNAXPEG0TL131569",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/c4425bf0be73.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "condition": "used",
-      "price": 36998.0,
+      "price": 34998.0,
       "price_currency": "CAD"
     },
     {
@@ -1488,24 +1479,13 @@
     },
     {
       "name": "New 2026 Ford Bronco Sport Badlandsin Spruce Grove",
-      "vin": "3FMCR9DAXTRE84981",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/new/cd0ccf32ff6d.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "new",
-      "price": 48877.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Ford Bronco Sport Badlandsin Spruce Grove",
       "vin": "3FMCR9DA3TRE69819",
       "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/new/7de51d25b559.html",
       "year": 2026,
       "make": "Ford",
       "model": "Bronco Sport",
       "condition": "new",
-      "price": 53882.0,
+      "price": 45632.0,
       "price_currency": "CAD"
     },
     {
@@ -1528,17 +1508,6 @@
       "model": "Explorer",
       "condition": "new",
       "price": 60038.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Ford Explorer Tremorin Spruce Grove",
-      "vin": "1FMUK8JH6TGB85919",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/new/4c8837fa933c.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Explorer",
-      "condition": "new",
-      "price": 65167.0,
       "price_currency": "CAD"
     },
     {
@@ -1571,7 +1540,7 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "new",
-      "price": 86336.0,
+      "price": 76901.0,
       "price_currency": "CAD"
     },
     {
@@ -1593,7 +1562,7 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "new",
-      "price": 84586.0,
+      "price": 75151.0,
       "price_currency": "CAD"
     },
     {
@@ -1604,7 +1573,7 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "new",
-      "price": 108706.0,
+      "price": 100271.0,
       "price_currency": "CAD"
     },
     {
@@ -1626,7 +1595,7 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "new",
-      "price": 83306.0,
+      "price": 72871.0,
       "price_currency": "CAD"
     },
     {
@@ -1637,7 +1606,7 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "new",
-      "price": 86936.0,
+      "price": 77501.0,
       "price_currency": "CAD"
     },
     {
@@ -1648,7 +1617,7 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "new",
-      "price": 68287.0,
+      "price": 57852.0,
       "price_currency": "CAD"
     },
     {
@@ -1802,7 +1771,7 @@
       "make": "Ford",
       "model": "Super Duty",
       "condition": "new",
-      "price": 123718.0,
+      "price": 119138.0,
       "price_currency": "CAD"
     },
     {
@@ -1846,18 +1815,7 @@
       "make": "GMC",
       "model": "Terrain",
       "condition": "used",
-      "price": 37488.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Terrain ",
-      "vin": "3GKALUEG8TL131780",
-      "url": "https://willyml1979-dotcom.github.io/zender-ford-mirror/used/743db14a4609.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Terrain",
-      "condition": "used",
-      "price": 37488.0,
+      "price": 35998.0,
       "price_currency": "CAD"
     },
     {
